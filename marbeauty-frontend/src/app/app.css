@@ -1,0 +1,12 @@
+.layout {
+  display: flex;
+  font-family: Arial;
+}
+
+.content {
+  margin-left: 240px;
+  padding: 25px;
+  width: 100%;
+  background: #f4f6fb;
+  min-height: 100vh;
+}

@@ -1,0 +1,34 @@
+<h1>👤 Clientes</h1>
+
+<div class="card">
+
+  <input [(ngModel)]="nuevo.nombre" placeholder="Nombre">
+  <input [(ngModel)]="nuevo.telefono" placeholder="Teléfono">
+  <input [(ngModel)]="nuevo.email" placeholder="Email">
+
+  <button (click)="crear()">Crear cliente</button>
+
+</div>
+
+<div class="card">
+
+  <table>
+    <tr>
+      <th>Nombre</th>
+      <th>Teléfono</th>
+      <th>Email</th>
+      <th>Acción</th>
+    </tr>
+
+    <tr *ngFor="let c of clientes">
+      <td>{{c.nombre}}</td>
+      <td>{{c.telefono}}</td>
+      <td>{{c.email}}</td>
+      <td>
+        <button (click)="eliminar(c.id)">Eliminar</button>
+      </td>
+    </tr>
+
+  </table>
+
+</div>
